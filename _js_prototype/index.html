@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signal Desk</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">◆ Signal Desk</div>
+    <div class="controls">
+      <select id="market" title="Market">
+        <option value="futures">USDⓈ-M Futures</option>
+        <option value="spot">Spot</option>
+      </select>
+      <input id="symbol" list="symbols" placeholder="BTCUSDT" autocomplete="off" spellcheck="false">
+      <datalist id="symbols"></datalist>
+      <select id="interval" title="Timeframe">
+        <option value="1m">1m</option>
+        <option value="3m">3m</option>
+        <option value="5m">5m</option>
+        <option value="15m">15m</option>
+        <option value="30m">30m</option>
+        <option value="1h">1h</option>
+        <option value="2h">2h</option>
+        <option value="4h">4h</option>
+        <option value="6h">6h</option>
+        <option value="12h">12h</option>
+        <option value="1d">1d</option>
+      </select>
+      <select id="bars" title="Candles to load — more candles = longer backtest">
+        <option value="1000">1,000 candles</option>
+        <option value="1500">1,500 candles</option>
+        <option value="3000">3,000 candles</option>
+        <option value="5000">5,000 candles</option>
+      </select>
+      <button id="loadBtn" class="primary">Load</button>
+    </div>
+    <div class="status"><span id="wsDot" class="dot"></span><span id="statusText">Idle</span></div>
+  </header>
+
+  <main class="layout">
+    <section class="chart-area">
+      <div class="legend">
+        <div id="legendMain"></div>
+        <div class="legend-keys">
+          <span><i style="background:#f0b90b"></i>EMA50</span>
+          <span><i style="background:#b084f5"></i>EMA200</span>
+          <span><i class="dotted"></i>Supertrend</span>
+        </div>
+        <div id="hover" class="legend-hover"></div>
+      </div>
+      <div id="banner" class="banner" hidden></div>
+      <div id="mainChart" class="chart-main"></div>
+      <div class="osc-wrap">
+        <div class="osc-label">Bias score · −100 bearish … +100 bullish · dashed = signal threshold</div>
+        <div id="oscChart" class="chart-osc"></div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <section id="biasCard" class="card"><p class="muted">Loading…</p></section>
+      <section id="planCard" class="card"></section>
+
+      <section id="calcCard" class="card">
+        <div class="card-head">
+          <h3>Trade calculator</h3>
+          <span id="levelsMode" class="badge">AUTO</span>
+        </div>
+        <div class="grid-2">
+          <label>Balance (USDT)<input id="inBalance" type="number" min="0" step="any"></label>
+          <label>Risk per trade %<input id="inRiskPct" type="number" min="0.1" max="10" step="0.1"></label>
+          <label>Margin per trade (USDT)<input id="inMargin" type="number" min="0" step="any"></label>
+          <label>Leverage
+            <div class="lev-row">
+              <input id="inLeverage" type="range" min="1" max="125" step="1">
+              <input id="inLeverageNum" type="number" min="1" max="125" step="1">
+            </div>
+          </label>
+        </div>
+        <div class="lev-presets">
+          <button class="ghost small" data-lev="10">10x</button>
+          <button class="ghost small" data-lev="20">20x</button>
+          <button class="ghost small" data-lev="50">50x</button>
+          <button class="ghost small" data-lev="75">75x</button>
+          <button class="ghost small" data-lev="100">100x</button>
+          <button class="ghost small" data-lev="125">125x</button>
+        </div>
+        <div class="grid-3 levels">
+          <label>Side
+            <select id="inSide"><option value="LONG">LONG</option><option value="SHORT">SHORT</option></select>
+          </label>
+          <label>Entry<input id="inEntry" type="number" step="any"></label>
+          <label class="sl">Stop-loss<input id="inSl" type="number" step="any"></label>
+          <label class="tp">TP1<input id="inTp1" type="number" step="any"></label>
+          <label class="tp">TP2<input id="inTp2" type="number" step="any"></label>
+          <label class="tp">TP3<input id="inTp3" type="number" step="any"></label>
+        </div>
+        <div class="row-actions">
+          <button id="btnAuto" class="ghost small">↺ Use signal levels</button>
+          <label class="inline">MMR %<input id="inMmr" type="number" min="0" step="0.05" title="Maintenance margin rate. ~0.4–0.5% for BTC/ETH small positions, 1%+ for many altcoins. Check the symbol's leverage bracket on Binance."></label>
+          <label class="inline">Fee %<input id="inFee" type="number" min="0" step="0.01" title="Taker fee per side. Binance USDⓈ-M regular: 0.05%"></label>
+        </div>
+        <div id="calcOut"></div>
+      </section>
+
+      <section id="btCard" class="card"></section>
+
+      <details id="settingsCard" class="card">
+        <summary>Strategy settings</summary>
+        <div class="grid-2">
+          <label>Signal threshold<input id="setThreshold" type="number" min="30" max="95" step="5"></label>
+          <label>Re-arm below<input id="setRearm" type="number" min="0" max="90" step="5"></label>
+          <label>ADX trend minimum<input id="setAdx" type="number" min="0" max="50" step="1"></label>
+          <label>Stop-loss mode
+            <select id="setSlMode"><option value="atr">ATR multiple</option><option value="swing">Swing high/low</option></select>
+          </label>
+          <label>SL × ATR<input id="setSlAtr" type="number" min="0.5" max="5" step="0.1"></label>
+          <label>Backtest target (R)<input id="setTargetR" type="number" min="0.5" max="5" step="0.5"></label>
+          <label>Max candles per trade<input id="setMaxBars" type="number" min="5" max="1000" step="1"></label>
+          <label class="check"><input id="setHtf" type="checkbox"> Higher-timeframe filter</label>
+        </div>
+        <p class="muted small">Indicator periods and score weights live in <code>js/config.js</code>.</p>
+      </details>
+
+      <p class="disclaimer">
+        Educational tool, not financial advice. Signals are rules applied to past prices and are wrong often.
+        Leverage multiplies losses as fast as gains — only trade money you can afford to lose.
+      </p>
+    </aside>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/indicators.js"></script>
+  <script src="js/strategy.js"></script>
+  <script src="js/backtest.js"></script>
+  <script src="js/risk.js"></script>
+  <script src="js/binance.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+⠋ Loading 365 days of BTC 5m candles…
+⠋ BTC: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠙ BTC: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠹ BTC: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠸ BTC: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠴ BTC: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠇ BTC: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠏ BTC: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…
+⠋ BTC: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠙ BTC: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠹ BTC: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…
+⠋ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠙ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠹ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠸ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠼ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠦ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠧ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠇ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠏ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠋ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠙ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠸ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠴ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠦ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠧ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠏ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠙ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠹ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠴ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠦ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠇ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠙ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠹ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠼ BTC: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…
+⠋ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠙ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠹ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠸ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠼ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠦ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠇ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠋ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠋ BTC: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…
+⠋ Loading 365 days of ETH 5m candles…
+⠋ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠙ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠹ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠸ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠼ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠦ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠧ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠏ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠋ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠙ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠹ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠸ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠴ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠦ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠧ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠏ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠙ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠸ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠴ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠧ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠏ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠙ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠸ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠼ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠦ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠇ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…⠇ ETH: tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend…
+⠋ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠙ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠹ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠸ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠴ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠧ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠇ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…⠋ ETH: tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend…
+⠋ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠙ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠹ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠸ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠴ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠦ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠧ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠏ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠋ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠙ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠹ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠸ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠼ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠦ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠧ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠏ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠙ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠸ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠴ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠧ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠇ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠋ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠹ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠼ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠦ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…⠦ ETH: stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend…
+⠋ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠙ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠹ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠸ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠴ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠧ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠏ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…⠋ ETH: stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend…
+────────────────────────────────────────────────────────────────── Liquidity sweep (stop hunt) research ──────────────────────────────────────────────────────────────────
+Coins: BTC, ETH · 365 days of 5m Binance futures candles · BTC: 2025-11-05 → 2026-11-05 · ETH: 2025-11-05 → 2026-11-05
+Long: price pierces a confirmed swing low (level timeframe) and closes back above it within 3 candles, pierce ≤ 1.5 ATR deep. Entry next candle open, stop 0.1 ATR beyond 
+the wick (or at least 0.8 ATR away in the second style). Shorts mirrored at swing highs. Trend filter = 50/200 EMA on the trend timeframe. CVD divergence = price swept 
+lower but cumulative volume delta stayed higher than at the swing low. First 65% of time = train, rest = test.
+
+tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend · fee 0.05%/side (market orders)                                                              
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │         3631/2016 │ 0.17% │ 0.57R │       49% (99%) │ -1.06R │ -1.01R │ -0.97R │ -0.93R │ -0.99R │ -0.89R │ TRAIL -0.71R → -0.89R │    -15.8 │
+│ + trend filter   │         1795/1025 │ 0.18% │ 0.56R │       48% (98%) │ -1.04R │ -1.01R │ -0.95R │ -0.92R │ -0.98R │ -0.91R │ TP3 -0.70R → -0.92R   │    -15.2 │
+│ + CVD divergence │          1661/897 │ 0.17% │ 0.60R │      50% (101%) │ -1.11R │ -1.02R │ -0.99R │ -0.93R │ -1.00R │ -0.88R │ TRAIL -0.59R → -0.88R │    -10.8 │
+│ + trend + CVD    │           854/436 │ 0.17% │ 0.60R │      52% (103%) │ -1.12R │ -1.02R │ -0.92R │ -0.86R │ -0.98R │ -0.85R │ TP3 -0.68R → -0.86R   │     -8.8 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+tight stop just beyond the wick · 5m trigger · 15m levels · 1h trend · fee 0.02%/side (limit orders)                                                               
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │         3631/2016 │ 0.17% │ 0.23R │       49% (70%) │ -0.47R │ -0.41R │ -0.38R │ -0.34R │ -0.39R │ -0.30R │ TRAIL -0.27R → -0.30R │     -5.6 │
+│ + trend filter   │         1795/1025 │ 0.18% │ 0.23R │       48% (69%) │ -0.46R │ -0.43R │ -0.37R │ -0.34R │ -0.40R │ -0.33R │ TP3 -0.26R → -0.34R   │     -6.2 │
+│ + CVD divergence │          1661/897 │ 0.17% │ 0.24R │       50% (70%) │ -0.50R │ -0.41R │ -0.38R │ -0.32R │ -0.39R │ -0.27R │ TRAIL -0.15R → -0.27R │     -3.4 │
+│ + trend + CVD    │           854/436 │ 0.17% │ 0.24R │       52% (71%) │ -0.48R │ -0.39R │ -0.29R │ -0.23R │ -0.34R │ -0.22R │ TP3 -0.23R → -0.23R   │     -2.6 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend · fee 0.05%/side (market orders)                                                              
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │           915/515 │ 0.36% │ 0.27R │       42% (72%) │ -0.57R │ -0.60R │ -0.54R │ -0.59R │ -0.58R │ -0.72R │ TP2 -0.40R → -0.54R   │     -8.6 │
+│ + trend filter   │           412/252 │ 0.36% │ 0.28R │       39% (71%) │ -0.57R │ -0.63R │ -0.66R │ -0.69R │ -0.62R │ -0.82R │ TRAIL -0.43R → -0.82R │     -8.9 │
+│ + CVD divergence │           415/242 │ 0.35% │ 0.28R │       43% (74%) │ -0.60R │ -0.62R │ -0.60R │ -0.61R │ -0.61R │ -0.70R │ TRAIL -0.32R → -0.70R │     -6.0 │
+│ + trend + CVD    │            192/97 │ 0.34% │ 0.29R │       37% (73%) │ -0.59R │ -0.71R │ -0.86R │ -0.84R │ -0.74R │ -0.93R │ TRAIL -0.28R → -0.93R │     -7.1 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+tight stop just beyond the wick · 15m trigger · 1h levels · 4h trend · fee 0.02%/side (limit orders)                                                               
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │           915/515 │ 0.36% │ 0.11R │       42% (59%) │ -0.30R │ -0.33R │ -0.28R │ -0.32R │ -0.31R │ -0.45R │ TP2 -0.20R → -0.28R   │     -4.5 │
+│ + trend filter   │           412/252 │ 0.36% │ 0.11R │       39% (58%) │ -0.31R │ -0.38R │ -0.41R │ -0.44R │ -0.37R │ -0.57R │ TRAIL -0.22R → -0.57R │     -6.3 │
+│ + CVD divergence │           415/242 │ 0.35% │ 0.11R │       43% (60%) │ -0.31R │ -0.33R │ -0.31R │ -0.32R │ -0.32R │ -0.41R │ TRAIL -0.11R → -0.41R │     -3.7 │
+│ + trend + CVD    │            192/97 │ 0.34% │ 0.12R │       37% (59%) │ -0.32R │ -0.44R │ -0.59R │ -0.57R │ -0.46R │ -0.66R │ TRAIL -0.07R → -0.66R │     -5.2 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend · fee 0.05%/side (market orders)                                                                   
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │         3631/2016 │ 0.19% │ 0.53R │       50% (90%) │ -0.84R │ -0.81R │ -0.77R │ -0.73R │ -0.79R │ -0.75R │ TRAIL -0.56R → -0.75R │    -16.5 │
+│ + trend filter   │         1795/1025 │ 0.19% │ 0.52R │       48% (90%) │ -0.83R │ -0.82R │ -0.74R │ -0.72R │ -0.79R │ -0.80R │ TP3 -0.56R → -0.72R   │    -12.7 │
+│ + CVD divergence │          1661/897 │ 0.19% │ 0.54R │       50% (91%) │ -0.86R │ -0.81R │ -0.76R │ -0.72R │ -0.79R │ -0.70R │ TRAIL -0.45R → -0.70R │     -9.9 │
+│ + trend + CVD    │           854/436 │ 0.19% │ 0.53R │       52% (93%) │ -0.88R │ -0.83R │ -0.71R │ -0.66R │ -0.79R │ -0.72R │ TRAIL -0.51R → -0.72R │     -7.4 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+stop at least 0.8 ATR away · 5m trigger · 15m levels · 1h trend · fee 0.02%/side (limit orders)                                                                    
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │         3631/2016 │ 0.19% │ 0.21R │       50% (66%) │ -0.36R │ -0.33R │ -0.28R │ -0.25R │ -0.31R │ -0.27R │ TRAIL -0.20R → -0.27R │     -6.2 │
+│ + trend filter   │         1795/1025 │ 0.19% │ 0.21R │       48% (66%) │ -0.35R │ -0.35R │ -0.27R │ -0.24R │ -0.32R │ -0.32R │ TP3 -0.20R → -0.24R   │     -4.5 │
+│ + CVD divergence │          1661/897 │ 0.19% │ 0.22R │       50% (66%) │ -0.38R │ -0.32R │ -0.27R │ -0.23R │ -0.30R │ -0.21R │ TRAIL -0.08R → -0.21R │     -3.1 │
+│ + trend + CVD    │           854/436 │ 0.19% │ 0.21R │       52% (67%) │ -0.37R │ -0.31R │ -0.19R │ -0.14R │ -0.27R │ -0.20R │ TRAIL -0.14R → -0.20R │     -2.1 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend · fee 0.05%/side (market orders)                                                                   
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │           915/515 │ 0.39% │ 0.26R │       43% (68%) │ -0.46R │ -0.49R │ -0.52R │ -0.52R │ -0.51R │ -0.60R │ TP2 -0.30R → -0.52R   │     -8.7 │
+│ + trend filter   │           412/252 │ 0.38% │ 0.26R │       40% (68%) │ -0.47R │ -0.54R │ -0.67R │ -0.67R │ -0.57R │ -0.70R │ TP3 -0.32R → -0.67R   │     -7.2 │
+│ + CVD divergence │           415/242 │ 0.39% │ 0.25R │       43% (69%) │ -0.48R │ -0.51R │ -0.56R │ -0.53R │ -0.53R │ -0.58R │ TRAIL -0.25R → -0.58R │     -5.6 │
+│ + trend + CVD    │            192/97 │ 0.39% │ 0.26R │       37% (69%) │ -0.48R │ -0.64R │ -0.84R │ -0.80R │ -0.69R │ -0.81R │ TP3 -0.26R → -0.80R   │     -5.7 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+stop at least 0.8 ATR away · 15m trigger · 1h levels · 4h trend · fee 0.02%/side (limit orders)                                                                    
+┌──────────────────┬───────────────────┬───────┬───────┬─────────────────┬────────┬────────┬────────┬────────┬────────┬────────┬───────────────────────┬──────────┐
+│ Variant          │ Trades train/test │  Stop │  Fees │ TP1 hit (needs) │    TPH │    TP1 │    TP2 │    TP3 │  SCALE │  TRAIL │ Best on train → test  │ t (test) │
+├──────────────────┼───────────────────┼───────┼───────┼─────────────────┼────────┼────────┼────────┼────────┼────────┼────────┼───────────────────────┼──────────┤
+│ Sweep only       │           915/515 │ 0.39% │ 0.10R │       43% (57%) │ -0.25R │ -0.27R │ -0.31R │ -0.31R │ -0.29R │ -0.38R │ TP2 -0.13R → -0.31R   │     -5.2 │
+│ + trend filter   │           412/252 │ 0.38% │ 0.10R │       40% (57%) │ -0.26R │ -0.32R │ -0.46R │ -0.46R │ -0.35R │ -0.49R │ TP3 -0.14R → -0.46R   │     -4.9 │
+│ + CVD divergence │           415/242 │ 0.39% │ 0.10R │       43% (58%) │ -0.25R │ -0.28R │ -0.33R │ -0.30R │ -0.31R │ -0.36R │ TRAIL -0.08R → -0.36R │     -3.5 │
+│ + trend + CVD    │            192/97 │ 0.39% │ 0.10R │       37% (58%) │ -0.25R │ -0.41R │ -0.62R │ -0.58R │ -0.46R │ -0.58R │ TP3 -0.08R → -0.58R   │     -4.1 │
+└──────────────────┴───────────────────┴───────┴───────┴─────────────────┴────────┴────────┴────────┴────────┴────────┴────────┴───────────────────────┴──────────┘
+Plan columns = average R per trade on the TEST period after fees.
+
+Per coin · best variant on train (limit-order fees)                                                
+┌──────┬──────────┬─────────────┬──────────────────┬───────┬────────┬────────┬─────────────┬──────┐
+│ Coin │ Stop     │ Setup       │ Variant          │ Plan  │  Train │   Test │ Test trades │    t │
+├──────┼──────────┼─────────────┼──────────────────┼───────┼────────┼────────┼─────────────┼──────┤
+│ BTC  │ tight    │ 5m trigger  │ + CVD divergence │ TRAIL │ -0.16R │ -0.35R │         441 │ -3.0 │
+│ ETH  │ tight    │ 5m trigger  │ + trend + CVD    │ TP3   │ -0.10R │ -0.18R │         222 │ -1.4 │
+│ BTC  │ tight    │ 15m trigger │ + trend + CVD    │ TRAIL │ +0.01R │ -0.43R │          54 │ -2.1 │
+│ ETH  │ tight    │ 15m trigger │ + CVD divergence │ TRAIL │ -0.00R │ -0.50R │         120 │ -3.3 │
+│ BTC  │ ≥0.8 ATR │ 5m trigger  │ + CVD divergence │ TRAIL │ -0.11R │ -0.28R │         441 │ -2.8 │
+│ ETH  │ ≥0.8 ATR │ 5m trigger  │ + trend + CVD    │ TP3   │ -0.02R │ -0.12R │         222 │ -1.0 │
+│ BTC  │ ≥0.8 ATR │ 15m trigger │ + trend + CVD    │ TP3   │ -0.05R │ -0.41R │          54 │ -1.9 │
+│ ETH  │ ≥0.8 ATR │ 15m trigger │ + CVD divergence │ TRAIL │ +0.06R │ -0.50R │         120 │ -4.0 │
+└──────┴──────────┴─────────────┴──────────────────┴───────┴────────┴────────┴─────────────┴──────┘
+
+Nothing passed the out-of-sample test (needs: positive on train AND on test with t ≥ 2.0).
