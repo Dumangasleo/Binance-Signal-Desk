@@ -82,15 +82,20 @@ def sort_rows(rows: list) -> list:
     return sorted(rows, key=lambda r: (STATE_ORDER.get(r["state"], 9), -abs(r.get("score") or 0)))
 
 
-def scan(ex, coins: list, market: str, tf: str, fee: float, workers: int = 6, on_progress=None) -> list:
+def scan(ex, coins: list, market: str, tf: str, fee: float, workers: int = 2, on_progress=None) -> list:
+    # I-load daan ang markets kausa ra para dili mag-away ang threads
+    ex.load_markets()
     rows = []
-    with ThreadPoolExecutor(max_workers=workers) as pool:
+    # I-limit sa max 2 workers para dili mapuno ang 512MB RAM sa Render ug dili ma-timeout ang proxy
+    safe_workers = min(workers, 2)
+    with ThreadPoolExecutor(max_workers=safe_workers) as pool:
         futures = {pool.submit(scan_coin, ex, c, market, tf, fee): c for c in coins}
         for done, fut in enumerate(as_completed(futures), 1):
             coin = futures[fut]
             try:
                 rows.append(fut.result())
             except Exception as e:
+                print(f"[SCAN ERROR] {coin}: {e}", flush=True)
                 rows.append({"coin": coin, "state": "error", "action": "—", "error": str(e), "score": 0.0})
             if on_progress:
                 on_progress(done, len(coins), coin)
