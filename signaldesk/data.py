@@ -1,4 +1,5 @@
 import math
+import os
 from dataclasses import dataclass
 
 import ccxt
@@ -29,7 +30,16 @@ class MarketData:
 
 def make_exchange(market: str):
     cls = ccxt.binanceusdm if market == "futures" else ccxt.binance
-    return cls({"enableRateLimit": True})
+    config = {"enableRateLimit": True}
+
+    proxy = os.environ.get("PROXY_URL")
+    if proxy:
+        config["proxies"] = {
+            "http": proxy,
+            "https": proxy,
+        }
+
+    return cls(config)
 
 
 def normalize_symbol(raw: str, market: str) -> str:
