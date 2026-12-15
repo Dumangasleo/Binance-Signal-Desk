@@ -1,4 +1,6 @@
+import json
 import math
+import os
 import time
 import uuid
 from pathlib import Path
@@ -27,8 +29,34 @@ NUMERIC = ["created", "confidence", "entry", "sl", "tp_half", "tp1", "tp2", "tp3
 TEXT = [c for c in COLUMNS if c not in NUMERIC]
 
 
+def _get_sheet():
+    creds_raw = os.environ.get("GOOGLE_CREDENTIALS_JSON")
+    sheet_name = os.environ.get("GOOGLE_SHEET_NAME")
+    if not creds_raw or not sheet_name:
+        return None
+    import gspread
+    from google.oauth2.service_account import Credentials
+
+    scopes = [
+        "https://www.googleapis.com/auth/spreadsheets",
+        "https://www.googleapis.com/auth/drive",
+    ]
+    creds = Credentials.from_service_account_info(json.loads(creds_raw), scopes=scopes)
+    client = gspread.authorize(creds)
+    return client.open(sheet_name).sheet1
+
+
 def load_journal(path: Path = JOURNAL_PATH) -> pd.DataFrame:
-    df = pd.read_csv(path, dtype=str) if path.exists() else pd.DataFrame(columns=COLUMNS)
+    ws = _get_sheet() if path == JOURNAL_PATH else None
+    if ws is not None:
+        values = ws.get_all_values()
+        if len(values) > 1:
+            df = pd.DataFrame(values[1:], columns=values[0]).replace("", np.nan)
+        else:
+            df = pd.DataFrame(columns=COLUMNS)
+    else:
+        df = pd.read_csv(path, dtype=str) if path.exists() else pd.DataFrame(columns=COLUMNS)
+
     for col in COLUMNS:
         if col not in df:
             df[col] = np.nan
@@ -39,6 +67,16 @@ def load_journal(path: Path = JOURNAL_PATH) -> pd.DataFrame:
 
 
 def save_journal(df: pd.DataFrame, path: Path = JOURNAL_PATH) -> None:
+    ws = _get_sheet() if path == JOURNAL_PATH else None
+    if ws is not None:
+        clean = df[COLUMNS].copy()
+        rows = [COLUMNS]
+        for row in clean.itertuples(index=False, name=None):
+            rows.append(["" if (v is None or (isinstance(v, float) and math.isnan(v))) else str(v) for v in row])
+        ws.clear()
+        ws.update(range_name="A1", values=rows, value_input_option="RAW")
+        return
+
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
     df[COLUMNS].to_csv(tmp, index=False)
